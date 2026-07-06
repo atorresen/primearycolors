@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="icon.ico">
+    <title>Prime-ary Colors</title>
+</head>
+<body>
+    <h1>How two-y is the number 42?</h1>
+
+    <table>
+        <tr>
+            <td>
+                 <div class="labeled-button">
+                    <h3>2</h3>
+                    <button id="button2" onclick="dropdown(2)" class="dropbtn"></button>
+                    <div id="2" class="dropdown-content"></div>
+                </div>
+            </td>
+            <td>
+                <div class="labeled-button">
+                    <h3>3</h3>
+                    <button id="button3" onclick="dropdown(3)" class="dropbtn"></button>
+                    <div id="3" class="dropdown-content"></div>
+                </div>
+            </td>
+            <td>
+                <div class="labeled-button">
+                    <h3>5</h3>
+                    <button id="button5" onclick="dropdown(5)" class="dropbtn"></button>
+                    <div id="5" class="dropdown-content"></div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+
+    <br>
+
+    <canvas id="canvas" width="100%" height="100%"></canvas>
+
+    <br>
+
+    <div id="swatches"></div>
+    
+    <br><br><hr><br>
+
+
+    This work was part of the <a href="https://gallery.bridgesmathart.org/exhibitions/bridges-2024-exhibition-of-mathematical-art">
+        Bridges 2024 Exhibition of Mathematical Art, Craft, and Design</a>.
+
+    <br><br><br><hr><br>
+
+    <h2>Definitions:</h2>
+
+    <p>Prime numbers -- like 2, 3, 5, 7, 11, etc. -- are numbers that cannot be further divided into other whole numbers.</p>
+
+    <p>Prime numbers can be used as the building blocks of all other whole numbers. The blueprint for building a number from prime numbers is called a "prime factorization".</p>
+
+    <p>The prime factorization of a number, <em>n</em>, tells you which prime numbers, and how many of each of them, need to be multiplied to create a value equal to <em>n</em>.</p>
+
+    <br>
+    <h2>Examples:</h2>
+
+    <p>‣		10 = 2 * 5.	2 and 5 are both prime numbers, so the prime factorization of 10 is 2 * 5.</p>
+    <p>‣		12 = 2 * 6.	2 is a prime number. 6 is not a prime number, so decompose further into 6 = 2 * 3.
+                2 and 3 are both prime numbers, so the prime factorization of 12 is 2 * 2 * 3.</p>
+
+    <p>Now that we see the blueprints for building the numbers 10 and 12... which of those numbers is more "two-y"?</p>
+
+    <p>‣		10 is built of one 5 and one 2. You could say that 10 is 50% made of 5 and 50% made of 2.</p>
+    <p>‣		12 is built of one 3 and two 2's. You could say that 12 is 33% made of 3's and 66% made of 2's.</p>
+    <p>So I think that 12 is two-y-er than 10.</p>
+
+    <br>
+    <h2>Visualization:</h2>
+
+    <p>The visualization above shows the numbers from 0 to 100 as bars whose heights represent the numbers' values (i.e., 50 is half as tall as 100).</p>
+    <p>Each <em>prime number</em> has been assigned its own color: 2 is red, 3 is green, 5 is blue, and the remaining
+        prime numbers less than 100 are each their own shade of gray.</p>
+    <p>Each <em>non-prime number</em> gets colored by blending the colors of the prime numbers in its prime factorization.</p>
+    <p>For example, 10 = 2 * 5 is a blend of one part 2 (red) and one part 5 (blue), which gives bar number 10 a purple-y color.</p>
+    <p>As we saw above, 12 = 2 * 2 * 3, so bar number 12 is colored as a blend of two parts 2 (red) and one part 3 (green). This combination gives a reddish brown.</p>
+
+    <br>
+    <h2>What colors on the visualization correspond to the two-y-er numbers?</h2>
+
+    <script src="script.js"></script>
+</body>
+</html>
