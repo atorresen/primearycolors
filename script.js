@@ -70,7 +70,7 @@ const primeFactorizations = [
 ];
 
 // number of numbers
-let max = 100;
+let sup = 101;
 
 // return the color assigned to a prime number
 let increaseQ = false;
@@ -80,7 +80,7 @@ function primeColor(p) {
         case 3: return color3; break;
         case 5: return color5; break;
         default:
-            let grayVal = Math.round(255 * p/max);
+            let grayVal = Math.round(255 * p/sup);
             if (increaseQ) {grayVal = 255 - grayVal};
             return `rgba(${grayVal}, ${grayVal}, ${grayVal}, 1)`;
             break;       
@@ -140,15 +140,15 @@ function updateImage() {
     ctx.fillStyle = pageBackgroundColor;
     ctx.fillRect(0, 0, w, h);
 
-    let l = (w/max);
+    let l = (w/sup);
     ctx.lineWidth = l;
 
-    for (let n = 2; n < max; n++) {
+    for (let n = 2; n < sup; n++) {
         let colors = factorColors(n);
         ctx.beginPath();
         for (let f of colors) {
             ctx.moveTo(l * n, h);
-            ctx.lineTo(l * n, h - ((h/max) * n));
+            ctx.lineTo(l * n, h - ((h/sup) * n));
             ctx.strokeStyle = f;
             ctx.stroke();
         } 
